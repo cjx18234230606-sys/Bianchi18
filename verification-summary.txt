@@ -1,0 +1,6 @@
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Clean project build (-DwarningAsError=true)  PASS 311 modules
+Source lines  32211
+Local theorems (including private and generated)  3854
+Axiom audit  PASS (allowed propext, Classical.choice, Quot.sound)
+leanchecker -v  PASS 311 local modules, relative to imported dependencies
