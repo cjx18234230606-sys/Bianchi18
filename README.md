@@ -5,7 +5,7 @@
 Jiaxuan Cao  
 School of Space and Earth Sciences, Beihang University
 
-[Read the paper (PDF, 25 pages)](Bianchi18.pdf) · [Download the paper, LaTeX and Lean proofs](Bianchi18-paper-and-proofs.zip) · [Verification summary](verification-summary.txt)
+[中文说明](README.zh-CN.md) · [Read the paper (PDF, 25 pages)](Bianchi18.pdf) · [Download the paper, LaTeX and Lean proofs](Bianchi18-paper-and-proofs.zip) · [Verification summary](verification-summary.txt)
 
 Two candidate cycles have the same periodic Kasner parameter and differ in the order of two transitions. Can a single interior orbit follow one of these boundary cycles indefinitely as it approaches the singularity?
 
