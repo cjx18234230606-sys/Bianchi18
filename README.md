@@ -35,7 +35,7 @@ All four routes give the same formal product of logarithmic transition maps. Sta
 
 ## Paper I · Exclusion, realization and a local stable manifold
 
-[Two heteroclinic 18-cycles in vacuum Bianchi $\mathrm{VI}^{*}_{-1/9}$](Bianchi18.pdf) starts from the classic and advanced cycles studied by [Buchner](https://arxiv.org/abs/2503.02684v1).
+[Two heteroclinic 18-cycles in vacuum Bianchi VI* (−1/9)](Bianchi18.pdf) starts from the classic and advanced cycles studied by [Buchner](https://arxiv.org/abs/2503.02684v1).
 
 - [Theorem A](ThreeTheorems.lean#L27) excludes a specified common vertex from any interior past limit set contained in the pure classic network. This rules out every signing of the full classic cycle.
 - [Theorem B](ThreeTheorems.lean#L43) realizes a signed advanced cycle and its reflection as exact past limit sets, with ordered visits and diverging gaps.
@@ -43,7 +43,7 @@ All four routes give the same formal product of logarithmic transition maps. Sta
 
 ## Paper II · The full stable set
 
-[The full stable set of a heteroclinic 18-cycle network in vacuum Bianchi $\mathrm{VI}^{*}_{-1/9}$](Bianchi18-II.pdf) starts with an arbitrary interior orbit approaching the 22-edge network. No sequence of returns or branch choices is assumed.
+[The full stable set of a heteroclinic 18-cycle network in vacuum Bianchi VI* (−1/9)](Bianchi18-II.pdf) starts with an arbitrary interior orbit approaching the 22-edge network. No sequence of returns or branch choices is assumed.
 
 - [Theorem A](PhaseTwo.lean#L24) shows that every such orbit meets a sign copy of the section graph. Its images under the flow for all real times give eight disjoint sets of initial states. Two remain in the component with positive y and A.
 - [Theorem B](PhaseTwo.lean#L58) identifies all possible full past limit sets as the eight compatible signed AC cycles. Each orbit tracks exactly one. It eventually stays a positive distance from the alternative arcs above any fixed positive amplitude threshold.
