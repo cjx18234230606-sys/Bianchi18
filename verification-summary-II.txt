@@ -1,0 +1,10 @@
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+SOURCE TREE VERIFIED
+Clean project build (-DwarningAsError=true)  PASS 357 modules (0 reused)
+First stage  311 pinned modules, 3854 local theorems
+Second stage  46 modules, 481 local theorems
+Source lines  36784
+Additional Mathlib modules rebuilt from pinned sources  11
+Axiom audit  PASS 5672 local declarations, including 4335 theorems
+Allowed axioms  propext, Classical.choice, Quot.sound
+leanchecker -v  PASS 357 local modules relative to imported dependencies
