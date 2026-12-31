@@ -1,0 +1,35 @@
+Paper III | Kasner isolation and cycle selection in exceptional vacuum Bianchi cosmology
+
+--- verification/reports/summary.txt ---
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+SOURCE TREE VERIFIED (PhaseFour.lean)
+Clean project build (-DwarningAsError=true)  PASS 561 modules (0 reused)
+First stage  311 pinned modules, 3854 local theorems
+Second stage  46 pinned modules, 481 local theorems
+Third stage  25 pinned modules, 206 local theorems
+Fourth stage  179 modules, 1978 local theorems
+Source lines  57825
+Additional Mathlib modules rebuilt from pinned sources  11
+Axiom audit  PASS 8470 local declarations, including 6519 theorems
+Allowed axioms  propext, Classical.choice, Quot.sound
+leanchecker -v  PASS 561 local modules relative to imported dependencies
+
+--- verification/reports/checks.txt ---
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Checked 561 local module sources and object hashes
+PASS Restate.lean  33 examples
+PASS Geometry.lean  7 examples
+PASS Specialization.lean  9 examples
+Checked 156 paths, 164 distinct body edges, 26 groups, 96 end-to-end checks under 8 roots.
+PASS 49 external examples with -DwarningAsError=true
+PASS separate axiom audit on 22 local check declarations
+PASS separate replay of four external check modules
+
+--- review/article.log ---
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Checked 561 source and object records
+'Article.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Article.one_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Article.two_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECKED 3 THEOREMS IN 3 LOCAL DECLARATIONS
+PASS Article.lean including separate axiom audit and kernel replay
